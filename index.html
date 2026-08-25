@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Fuelora · Fuelora</title>
+<meta name="description" content="Fuelora for Fuelora, a private vehicle log for India." />
+<style>
+  :root { color-scheme: light dark; --bg:#ffffff; --fg:#0f172a; --muted:#475569;
+          --accent:#c2410c; --border:#e2e8f0; --card:#f8f7f5; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#111827; --fg:#f9fafb; --muted:#9ca3af; --accent:#fb923c;
+            --border:#374151; --card:#1f2937; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); line-height:1.65;
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         font-size:17px; }
+  .wrap { max-width: 44rem; margin:0 auto; padding: 2.5rem 1.25rem 4rem; }
+  header { border-bottom:1px solid var(--border); padding-bottom:1.25rem; margin-bottom:2rem; }
+  .brand { display:flex; align-items:center; gap:.6rem; font-weight:700; font-size:1.15rem;
+           text-decoration:none; color:var(--fg); }
+  .dot { width:1.6rem; height:1.6rem; border-radius:.45rem; background:var(--accent); }
+  nav { margin-top:1rem; display:flex; gap:1.25rem; flex-wrap:wrap; }
+  nav a { color:var(--accent); text-decoration:none; font-weight:600; font-size:.95rem; }
+  nav a:hover { text-decoration:underline; }
+  h1 { font-size:1.9rem; line-height:1.2; margin:0 0 .35rem; }
+  h2 { font-size:1.15rem; margin:2rem 0 .5rem; }
+  .updated { color:var(--muted); font-size:.9rem; margin:0 0 2rem; }
+  p { margin:0 0 .9rem; }
+  a { color:var(--accent); }
+  footer { margin-top:3rem; padding-top:1.25rem; border-top:1px solid var(--border);
+           color:var(--muted); font-size:.9rem; }
+  ul { padding-left:1.2rem; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./"><span class="dot"></span>Fuelora</a>
+      <nav>
+        <a href="./">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Fuelora</h1>
+      <p class="updated">A private vehicle log for India.</p>
+      <p>Fuelora tracks fuel fill-ups, mileage, running costs, service history
+      and renewal reminders (insurance, PUC, registration) for your bike, scooter
+      or car.</p>
+      <h2>Your data stays yours</h2>
+      <p>Records live on your device. Fuelora runs no servers that hold your
+      data and never sells it. The only copy that leaves your phone is the backup
+      you choose to store in your own Google Drive, in a private app folder that
+      only Fuelora can open.</p>
+      <h2>Documents</h2>
+      <ul>
+        <li><a href="./privacy.html">Privacy Policy</a></li>
+        <li><a href="./terms.html">Terms of Service</a></li>
+      </ul>
+      <h2>Support</h2>
+      <p>Questions, bugs or a data request? Email
+      <a href="mailto:koushikdugk007@gmail.com">koushikdugk007@gmail.com</a>.</p>
+    </main>
+    <footer>
+      <p>Fuelora &middot; Contact <a href="mailto:koushikdugk007@gmail.com">koushikdugk007@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
